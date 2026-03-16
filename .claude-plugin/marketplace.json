@@ -1,0 +1,18 @@
+{
+  "name": "business-idea-killer",
+  "owner": {
+    "name": "CV"
+  },
+  "metadata": {
+    "description": "A ruthless business idea evaluator that scores ideas across 14 weighted categories and delivers honest Go / No-go verdicts."
+  },
+  "plugins": [
+    {
+      "name": "business-idea-killer",
+      "source": "./",
+      "description": "Ruthless, rubric-driven evaluation of business ideas. Scores across 14 weighted categories, applies confidence caps and sanity checks, and delivers a Go / Narrow and Test / Pivot / No-go verdict with customer objections, execution risks, and unit economics pressure tests.",
+      "version": "1.0.0",
+      "keywords": ["business", "startup", "evaluation", "rubric", "idea-validation"]
+    }
+  ]
+}
