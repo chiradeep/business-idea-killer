@@ -21,19 +21,10 @@ Give it a business idea — anything from a one-sentence pitch to a full PRD —
 Download the `.skill` file and use "Copy to your skills" in Cowork.
 
 ### As a Claude Code plugin marketplace
-```bash
-gh repo create business-idea-killer --public --description "Ruthless business idea evaluator plugin for Claude"
-cd business-idea-killer-plugin
-git init
-git add .
-git commit -m "Initial release: Business Idea Killer v1.0.0"
-git remote add origin <your-repo-url>
-git push -u origin main
-```
 
-Then anyone can install with:
+Install with:
 ```
-/plugin marketplace add <your-username>/business-idea-killer
+/plugin marketplace add chiradeep/business-idea-killer
 /plugin install business-idea-killer@business-idea-killer
 ```
 
