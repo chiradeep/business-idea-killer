@@ -1,15 +1,15 @@
 {
-  "name": "business-idea-killer",
+  "name": "agent-skills",
   "owner": {
-    "name": "CV"
+    "name": "Chiradeep Vittal"
   },
   "metadata": {
-    "description": "A ruthless business idea evaluator that scores ideas across 14 weighted categories and delivers honest Go / No-go verdicts."
+    "description": "A collection of plugins and skills developed by Chiradeep Vittal"
   },
   "plugins": [
     {
       "name": "business-idea-killer",
-      "source": "./",
+      "source": "./plugins/business-idea-killer",
       "description": "Ruthless, rubric-driven evaluation of business ideas. Scores across 14 weighted categories, applies confidence caps and sanity checks, and delivers a Go / Narrow and Test / Pivot / No-go verdict with customer objections, execution risks, and unit economics pressure tests.",
       "version": "1.0.0",
       "keywords": ["business", "startup", "evaluation", "rubric", "idea-validation"]
